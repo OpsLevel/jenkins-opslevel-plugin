@@ -16,7 +16,6 @@ jobs:
     permissions:
       checks: read
       contents: write
-      pull-requests: read
     outputs:
       should_release: ${{ steps.verify-ci-status.outputs.result == 'success' && steps.interesting-categories.outputs.interesting == 'true' }}
     steps:
